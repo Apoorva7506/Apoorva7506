@@ -1,8 +1,5 @@
 ## Apoorva Ambulgekar
 
-**AI Product Engineer | Columbia Business School | Ex-J.P. Morgan & Zscaler | Passionate about solving complex problems, taking end-to-end ownership and building impactful products at the intersection of AI, Engineering and Business.**
-
----
 
 I'm an AI Product Engineer with a background in software engineering, AI and Product Management.
 
