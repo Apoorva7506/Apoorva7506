@@ -18,6 +18,9 @@ The implementation accompanying the IEEE paper listed below. It applies coordina
 **TrialSieve** — *Columbia team project, repository private*
 A clinical trial pre-screening tool for research coordinators, built with two teammates for AI Engineering and Applications at Columbia. The system retrieves recruiting trials from ClinicalTrials.gov, ranks them using sentence embeddings, decomposes each trial's eligibility text into individual rules, and classifies every rule as met, not met or unknown alongside a supporting quotation. Verdicts whose quotations cannot be matched verbatim are downgraded to unknown, and an unknown result never excludes a patient.
 
+**Deal Discovery Engine** — *Columbia Business School capstone with Originalis*
+Venture firms lose deals they never see, because early-stage funding news surfaces in niche newsletters and regional press weeks before it reaches a centralised database. The system ingests those public feeds, uses LLM extraction into strict Pydantic schemas to turn unstructured text into structured company records, and ranks each company against a fund's investment thesis using cosine similarity over embeddings. I led the technical architecture and coordinated development across a six-person team. It structured 10,000+ data points across 500+ companies, and an A/B test on the analyst interface cut time-to-shortlist by 15%. The team's work is written up in [Analytics in Action @ Columbia Business School](https://medium.com/analytics-in-action-columbia-business-school/stop-missing-out-we-built-an-ai-tool-to-help-vcs-find-the-next-big-thing-before-everyone-else-a4ec347b2d8a), bylined by a teammate.
+
 ### Publications
 
 **Using CoordConv for Tabular Data Detection and Structure Recognition**
