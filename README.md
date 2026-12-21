@@ -1,10 +1,18 @@
 ## Apoorva Ambulgekar
 
-**AI Product Engineer** — I build AI products and the systems that run underneath them.
+**AI Product Engineer | Columbia University | Ex-J.P. Morgan & Zscaler**
 
-I spent three years as a software engineer on J.P. Morgan's fixed income settlement platform, which served more than 10,000 users at multi-billion-dollar daily transaction volumes. I then moved into agentic AI at Zscaler, where I shipped two production applications along with the evaluation layer that gated their releases. I am currently completing an MS in Management Science and Engineering at Columbia University, a degree offered jointly by Columbia Business School and Columbia Engineering.
+*Passionate about solving complex problems, taking end-to-end ownership, and building impactful products at the intersection of AI, engineering and business.*
 
-The work I am drawn to tends to follow one pattern: someone is doing by hand what a system should be doing for them — compiling a product launch status from five separate tools every week, netting sovereign bonds manually, or reading dozens of newsletters to avoid missing a single early-stage announcement. I am less interested in the technology involved than in the problem underneath it, and in what the work looks like once it has been resolved.
+---
+
+I'm an AI Product Engineer with a background in software engineering, AI and product management.
+
+I thrive on solving complex, ambiguous problems and taking end-to-end ownership — from understanding user and business needs to architecting, building and scaling technical solutions.
+
+My work spans backend engineering, distributed systems, agentic AI, multi-agent orchestration, applied machine learning and product development, built at J.P. Morgan and Zscaler, and through Columbia capstone collaborations with Uber and LVMH–Tiffany & Co.
+
+I'm driven by curiosity, continuous learning and a builder's mindset. I enjoy connecting technical possibilities with business opportunities, and turning ideas into reliable, scalable products that deliver measurable impact.
 
 ### Selected work
 
@@ -35,6 +43,6 @@ Springer, *Advances in Data and Information Sciences*, ICDIS 2022. [10.1007/978-
 
 ### Currently
 
-I am graduating from Columbia in December 2026 and am looking for full-time roles in product, technical product, applied AI and forward-deployed engineering from January 2027.
+Graduating from Columbia in December 2026 and looking for full-time roles in product, technical product, applied AI and forward-deployed engineering from January 2027.
 
 Contact: **ara2221@columbia.edu** · [LinkedIn](https://linkedin.com/in/apoorva-ambulgekar)
