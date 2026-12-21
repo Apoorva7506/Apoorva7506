@@ -14,7 +14,9 @@ Venture firms miss deals they never see. Early-stage funding news surfaces in ni
 
 The engine monitors public RSS feeds, industry newsletters and news aggregators, then filters and tags each company by sector and stage across pre-seed, seed and Series A. Every company is enriched with its website, the source that broke the news, round type, amount raised and date of announcement. A fit score ranks it against a firm's thesis, calibrated on founder background and company mission alongside sector and stage, and the analyst-facing output presents that score together with the alignment behind it rather than a bare ranking — in the published example, an 80% fit between a sample fund and a bootstrapped startup. The data collected doubles as a sourcing audit, surfacing the sectors and geographies where a firm's own network consistently fails to bring deals in.
 
-I led the technical architecture and coordinated development across the engineering workstream of a six-person team — three from Columbia Engineering, three from Columbia Business School. **The implementation lives in a private repository.**
+Analysts work with the results through a React discovery interface built alongside the pipeline, where search and filtering were refined against user feedback. Its UX flows were A/B tested in Amplitude with time-to-shortlist as the primary metric; the winning variant cut time-to-shortlist by 15% and reduced manual screening effort by 23%.
+
+I led the technical architecture and coordinated development across the engineering workstream of a six-person team — three from Columbia Engineering, three from Columbia Business School. **The pipeline and the interface live in private repositories.**
 
 Written up in [*Stop Missing Out: We Built an AI Tool to Help VCs Find the Next Big Thing*](https://medium.com/analytics-in-action-columbia-business-school/stop-missing-out-we-built-an-ai-tool-to-help-vcs-find-the-next-big-thing-before-everyone-else-a4ec347b2d8a), Analytics in Action @ Columbia Business School, bylined by a teammate.
 
